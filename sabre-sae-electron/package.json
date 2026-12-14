@@ -1,0 +1,31 @@
+{
+  "name": "sabre-sae-iur-integrator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Procesamiento local de SABRE IUR a layout SAE (25 columnas)",
+  "main": "electron/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "cli": "node src/cli.js",
+    "test": "node --test test/*.test.js",
+    "dist:win": "electron-builder --win nsis portable",
+    "dist:mac": "electron-builder --mac dmg",
+    "dist:linux": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "mx.djrtravel.sabre.sae",
+    "productName": "SABRE a SAE",
+    "files": ["electron/**/*", "src/**/*", "ui/**/*", "package.json", "README.md", "config.json"],
+    "directories": {"output": "dist"},
+    "win": {"target": ["nsis", "portable"]},
+    "mac": {"target": ["dmg"]},
+    "linux": {"target": ["AppImage"]}
+  },
+  "engines": {"node": ">=20"}
+}

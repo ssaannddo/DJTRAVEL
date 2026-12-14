@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "folioInicial": 0,
+  "yearFallback": 2026,
+  "folioPrefix": {"vuelo": "V", "hotel": "H", "mixto": "VH"},
+  "productos": {
+    "vueloSencillo": "AERSE", "vueloRedondo": "AERRE", "hotelSencillo": "HOSSE", "hotelDoble": "HOSDO", "hotelGenerico": "HOSPE", "tua": "TUAER", "asiento": "ASIEN", "equipaje": "EQUIP", "emdGenerico": null
+  },
+  "esquemaGravado": 1,
+  "esquemaTua": 0,
+  "impuesto4Gravado": 16,
+  "impuesto4Tua": 0,
+  "modoSeguro": true
+}
